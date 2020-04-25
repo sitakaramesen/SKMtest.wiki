@@ -11,3 +11,11 @@
 //.ssh/id_rsa.pubをgithubに登録(隠しフォルダの中)
 
 `$ ssh -T git@github,com`
+
+`git add [プッシュしたいファイル]`
+
+`git commit -m [コミットメッセージ]`
+
+`git remote add origin https://github.com/[ユーザー名]/[リポジトリ名].git`
+
+`git push -u origin master`
